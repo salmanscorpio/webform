@@ -1,0 +1,92 @@
+h1{ 
+    text-align: center;
+    text-emphasis: filled;
+    color: rgb(244, 247, 247);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    padding: 50px ;
+    background-color: #2f9cce;
+    border: solid #2f9cce;
+    width: 99%;
+}
+
+
+.mainform{
+    border: 3px solid #f1f1f1;
+    width: 40%;
+    margin: auto;
+    padding: 30px 30px 30px 30px;
+    background-color: #68c5f0;
+    border-radius: 25px;
+}
+
+#first_name{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+
+#last_name{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+
+#username{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+
+}
+
+#email{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+
+#psw{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+
+#psw-repeat{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+.clearfix{
+    text-align: center;
+    font-size: 10;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 3px solid #f1f1f1;
+    width: 10%;
+    margin: auto;
+    padding: 10px;
+    background-color: #176c99;
+    border-radius: 25px;
+}
+
+
+#p1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(234, 93, 74);
+    font-size: larger;
+
+}
+
+#p2{
+    text-align: center;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: darkslategray;
+    font-weight: 600;
+}
